@@ -10,7 +10,7 @@ With gaja MCP, companies can work from the same context, share skills, reduce to
 
 ## 40 GTM brains
 
-The go-to-market of 40 Italian startups, each written as a brain your agents can run: positioning, segments, personas, messaging and sales, read from public sources, with the skills we sell with. Explore them, and how the companies fund and buy from each other, on [trygaja.com/brains](https://www.trygaja.com/brains).
+The go-to-market of 40 tech startups, each written as a brain your agents can run: positioning, segments, personas, messaging and sales, read from public sources, with the skills we sell with. Explore them, and how the companies fund and buy from each other, on [trygaja.com/brains](https://www.trygaja.com/brains).
 
 ### Hiring and HR
 
