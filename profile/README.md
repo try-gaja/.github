@@ -74,14 +74,17 @@ The go-to-market of 40 tech startups, each written as a brain your agents can ru
 - **[CiaoDott](https://github.com/try-gaja/ciaodott-brain)**: AI voice assistants that answer the phone of medical practices.
 ## Get a brain
 
-Open its page on [trygaja.com/brains](https://www.trygaja.com/brains), press **Get this brain** and leave your work email. You receive one prompt: paste it in the Code tab of the Claude Desktop app, and Claude installs the brain on your computer.
+Open its page on [trygaja.com/brains](https://www.trygaja.com/brains), press **Get this brain** and leave your work email. The prompt appears on screen: paste it in the Code tab of the Claude Desktop app, and Claude installs the brain on your computer. We also email it to you, with the guide to start.
 
 ## Build your brain
 
-Want one for your own company? Press **Build your brain** on [trygaja.com/brains](https://www.trygaja.com/brains) and leave your email. We send you the template these 40 were built on, and the guide that fills it from your website, your documents, your calls and your CRM.
+Want one for your own company? Press **Build your brain** on [trygaja.com/brains](https://www.trygaja.com/brains) and leave your work email. We email you the open-source template these 40 were built on and the guide to build your own brain from it.
 
 ## Write to us
 
-[Talk with us](https://www.trygaja.com/contact) · gaja on [LinkedIn](https://www.linkedin.com/company/gaja-brain/) · [trygaja.com](https://www.trygaja.com) · info@trygaja.com
+- Gianluca D'Auria, co-founder of [gaja](https://www.trygaja.com), gianluca@trygaja.com, [LinkedIn](https://www.linkedin.com/in/gianlucadauria-gaja/)
+- Pietro Acerbis, co-founder of [gaja](https://www.trygaja.com), pietro@trygaja.com, [LinkedIn](https://www.linkedin.com/in/pietroacerbis-gaja/)
+
+[Talk with us](https://www.trygaja.com/contact) · gaja on [LinkedIn](https://www.linkedin.com/company/gaja-brain/)
 
 The team on GitHub: [Pietro Acerbis](https://github.com/pietroacerbis) · [Gianluca D'Auria](https://github.com/unclegian) · [Alessandro Afloarei](https://github.com/blade47)
